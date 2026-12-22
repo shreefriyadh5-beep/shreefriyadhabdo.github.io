@@ -7,10 +7,10 @@ const SOCIAL_LINKS = {
 };
 
 const products = [
-  {id:1,name:"قهوة يمنية أصيلة",tag:"اختيار موكاجي",description:"قهوة بطابع يمني غني، لعشاق النكهة الأصيلة ورائحة البن الدافئة.",image:"assets/images/roasted-coffee-beans.jpg"},
-  {id:2,name:"حبوب بن مختارة",tag:"حبوب كاملة",description:"حبوب قهوة مناسبة لمن يفضل طحن البن وتحضير فنجانه بطريقته الخاصة.",image:"assets/images/coffee-cup-lantern.jpg"},
-  {id:3,name:"قهوة مطحونة",tag:"سهلة التحضير",description:"خيار عملي لتحضير قهوتك اليومية والاستمتاع بلحظتك المفضلة.",image:"assets/images/coffee-cup-steam.jpg"},
-  {id:4,name:"أدوات تحضير القهوة",tag:"لعشاق القهوة",description:"أدوات تساعدك على إعداد تجربة قهوة جميلة في المنزل أو العمل.",image:"assets/images/coffee-brewing-tools.jpg"}
+  {id:1,name:"قهوة يمنية أصيلة",tag:"اختيار موكاجي",description:"قهوة بطابع يمني غني، لعشاق النكهة الأصيلة ورائحة البن الدافئة.",image:"roasted-coffee-beans.jpg"},
+  {id:2,name:"حبوب بن مختارة",tag:"حبوب كاملة",description:"حبوب قهوة مناسبة لمن يفضل طحن البن وتحضير فنجانه بطريقته الخاصة.",image:"coffee-cup-lantern.jpg"},
+  {id:3,name:"قهوة مطحونة",tag:"سهلة التحضير",description:"خيار عملي لتحضير قهوتك اليومية والاستمتاع بلحظتك المفضلة.",image:"coffee-cup-steam.jpg"},
+  {id:4,name:"أدوات تحضير القهوة",tag:"لعشاق القهوة",description:"أدوات تساعدك على إعداد تجربة قهوة جميلة في المنزل أو العمل.",image:"coffee-brewing-tools.jpg"}
 ];
 
 const productGrid = document.getElementById("productGrid");
